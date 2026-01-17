@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      //nums.map((element, index, array) => {
+      // array[index] = Math.pow(element, 2);
+      // console.log(array[index]);
+      //});
+
+      //nums.filter((element, index, array) => {
+      // if ((array[index] = element % 2 === 0)) {
+      //  console.log(element);
+      // }
+      //});
+      nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      sum = nums.reduce((accumulator, element) => {
+        return accumulator + element;
+      });
+      function avg(sum) {
+        average = sum / nums.length;
+        console.log(average);
+      }
+      avg(sum);
+    </script>
+  </body>
+</html>
